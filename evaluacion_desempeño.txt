@@ -1,0 +1,19 @@
+Sistema Difuso para Evaluación del Desempeño Laboral Integrando Habilidades Técnicas y Blandas
+
+Este proyecto consiste en el desarrollo de un sistema de evaluación del desempeño laboral utilizando lógica difusa, 
+diseñado para ofrecer una valoración más precisa y realista del rendimiento del personal. A diferencia de los métodos 
+tradicionales de evaluación, que son rígidos y poco sensibles a los matices humanos, este sistema permite trabajar con 
+variables imprecisas y subjetivas —como “buena cooperación” o “liderazgo medio”— y procesarlas a través de reglas que simulan 
+el razonamiento humano.
+
+El sistema combinará tanto criterios técnicos 
+(por ejemplo, puntualidad, calidad del trabajo) como habilidades blandas
+(como proactividad, trabajo en equipo y liderazgo), ofreciendo una calificación 
+final difusa que representa de forma integral el desempeño del evaluado.
+
+* Ingreso de calificaciones individuales para cada criterio de desempeño (en escala de 0 a 10).
+* Modelado de cada criterio como una variable lingüística difusa, con rangos como “bajo”, “medio” y “alto”.
+* Procesamiento de reglas difusas predefinidas que combinan los criterios para calcular el resultado final.
+* Visualización y lectura del resultado del desempeño global como una categoría lingüística (por ejemplo: "Aceptable", "Bueno", "Excelente").
+* Posibilidad de extender el sistema con más reglas, variables y perfiles de evaluación.
+
